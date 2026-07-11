@@ -1,17 +1,23 @@
-# AI Gesture Controller using Python
+AI Gesture Controller using Python
+This is an Artificial Intelligence (AI) project that allows you to control your computer's mouse cursor and perform clicks using hand and finger gestures. This project has been built completely from scratch using Python.
 
-हा एक आर्टिफिशियल इंटेलिजन्स (AI) प्रोजेक्ट आहे, ज्याच्या मदतीने तुम्ही तुमच्या हाताच्या बोटांच्या हालचालींद्वारे कॉम्प्युटरचा माऊस नियंत्रित करू शकता आणि क्लिक देखील करू शकता. हा प्रोजेक्ट पूर्णपणे पायथनमध्ये स्क्रॅचवरून बनवला आहे.
+Features
+Mouse Movement: The mouse cursor moves smoothly across the screen according to the movement of your index finger.
 
-## Features (वैशिष्ट्ये)
-- **Mouse Movement:** बोटाच्या हालचालीनुसार माऊस स्क्रीनवर फिरतो.
-- **Clicking:** पहिले बोट आणि अंगठा जवळ आणल्यास 'Left Click' ट्रिगर होते.
+Clicking: Bringing your index finger and thumb close together triggers a 'Left Click' action.
 
-## Requirements (लायब्ररीज)
-- Python 3.12
-- OpenCV
-- cvzone
-- PyAutoGUI
+Requirements (Libraries)
+Python 3.12
 
-## How to Run (कसे चालवायचे)
-```bash
+OpenCV
+
+cvzone
+
+PyAutoGUI
+
+How to Run
+Run the following command in your terminal:
+
+Bash
 py -3.12 main.py
+💡 Tip for your Portfolio/GitHub:
